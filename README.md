@@ -43,3 +43,23 @@ The tool works with any station's timetable and platform count, and we test it o
 ## MOCKUP
 
 <img width="790" height="468" alt="image" src="https://github.com/user-attachments/assets/9712d4f5-7f4f-45e9-a890-7b44d72af998" />
+
+## HOW TO RUN
+Run directly in VS Code (▶ Run Python File) or via:
+    python railway_platform_app.py
+
+## SAMPLE CASES
+- Case 1 
+  Input:
+
+  Output:
+
+- Case 2
+  Input:
+
+  Output:
+
+- Case 3
+  Input:
+
+  Output:
