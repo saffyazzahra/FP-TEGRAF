@@ -73,3 +73,10 @@ The tool works with any station's timetable and platform count (including real-t
     - `Change: Argo Anjasmoro (38B) moves from Platform B to Platform A`
     - `Change: CL Arjonegoro (447) moves from Platform A to Platform B`
     - `Change: Mutiara Timur (209A) moves from Platform B to Platform A`
+
+## AI Disclosure
+- Forming idea & implementation:
+  - Claude:
+    - https://claude.ai/share/6f3a9383-4651-4725-8847-1e77ee074e4b
+    - https://claude.ai/share/00cad102-11bf-4e05-b3cd-429a1926feea
+  - Antigravity: [Antigravity Chat Transcript](./antigravity.md)
