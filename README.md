@@ -53,7 +53,7 @@ The tool works with any station's timetable and platform count (including real-t
 
 ## HOW TO RUN
 1. Run `pip install streamlit plotly pandas` in the terminal
-2. Run directly in VS Code (▶ Run Python File) or:
+2. Run directly in VS Code or:
    ```bash
    python railway_platform_app.py
    ```
