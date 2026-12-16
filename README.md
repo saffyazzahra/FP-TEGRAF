@@ -47,6 +47,8 @@ The tool works with any station's timetable and platform count (including real-t
 - **Platform Duration Calculation**: Computed platform occupancy duration (`Departure - Arrival`); imputed missing time intervals using default durations (`10` mins for Antarkota, `8` mins for Commuter Line, `1` min for pass-through/*Langsung*).
 - **Template Format**: Standardized on `Time,Train,Train_Id,Type,Route,Duration,Platform` (matching `template.xlsx`), with auto-detection for comma- and semicolon-delimited CSVs.
 
+**Data collected from**: https://168railway.com/jadwal-stasiun
+
 ## MOCKUP
 
 <img width="790" height="468" alt="image" src="https://github.com/user-attachments/assets/9712d4f5-7f4f-45e9-a890-7b44d72af998" />
