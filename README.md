@@ -9,9 +9,9 @@
 
 ## OVERVIEW
 
-Train stations have a limited number of platforms, and no two trains can use the same platform at the same time. This project uses graph coloring to assign train visits to platforms without overlap, and to repair the assignment with minimal changes when a train is late. 
+Train stations have a limited number of platforms, and no two trains can use the same platform at the same time. This project uses graph coloring to assign train visits to platforms without overlap, and to repair the assignment with minimal changes when a train is late.
 
-The tool works with any station's timetable and platform count, and we test it on a real timetable from Surabaya Pasar Turi.
+The tool works with any station's timetable and platform count (including real-time mid-day `Current Time` filtering and adding new trains), and we test it on real timetables from **Surabaya Pasar Turi** and **Waru**.
 
 ## PROBLEMS
 
@@ -22,23 +22,30 @@ The tool works with any station's timetable and platform count, and we test it o
 ## CONCEPTS
 
 - **Graph Coloring**: Assigns a platform (color) to each train visit so no two overlapping trains share a platform.
-  - **Vertices**: Train visits at Pasar Turi (no pre-assigned platforms).
-  - **Time Windows and Edges**: Each vertex has a platform window built from duration times. Edges connect two visits whose platform time windows overlap.
+  - **Vertices**: Train visits at the station.
+  - **Time Windows and Edges**: Each vertex has a platform window `[Arrival, Arrival + Duration + Turnaround Buffer)`. Edges connect two visits whose time windows overlap.
   - **Undirected and Unweighted**: Time overlap is mutual (no direction) and binary (conflict vs. no conflict).
-- **Gantt <-> Graph Translation**: Each horizontal bar is a vertex, each platform row is a color, and the Gantt chart shows the conflict-free schedule rather than the raw conflicts.
-- **DSATUR Algorithm**: Colors the vertex with the most distinct already-used neighbor colors first (ties by highest degree, then earliest start time), picking the lowest conflict-free platform.
+- **Gantt <-> Graph Translation**: Each horizontal bar is a vertex, each platform row is a color, and the Gantt chart shows only the **present and upcoming** conflict-free schedule relative to `Current Time`.
+- **Welsh–Powell Algorithm**:
+  1. Compute the degree (number of overlapping trains) for each vertex.
+  2. Sort vertices in descending order of degree.
+  3. Color the highest-degree uncolored vertex and all non-adjacent vertices with Platform `A`, then repeat for `B`, `C`, ... until all vertices are colored.
+- **Equal-Load Platform Rebalancing (Anti-Crowding)**: When the user provides $N$ platforms (e.g., 6 platforms), unlocked trains are rebalanced across all $N$ conflict-free platforms so traffic is distributed equally rather than overloading Platform `A`.
+- **Minimal-Perturbation Delay Repair**: When using existing CSV platforms (`Platform` column ticked), trains that have already departed or are currently at the station are locked, and only conflicting upcoming trains are moved to the least-crowded conflict-free platform.
 
 ## PRACTICAL BENEFITS
 
-- **Prevents Platform Clashes**: Turns messy timetable overlaps into a clear conflict graph, ensuring no two simultaneous trains are sent to the same platform.
-- **Tests Capacity Limits**: Shows whether a given number of platforms is enough during peak hours or where bottlenecks occur.
-- **Supports Delay Recovery**: When a train is delayed, updating edges and recoloring with minimal changes keeps disruptions low by moving only the trains that need a new platform instead of reshuffling everything.
+- **Prevents Platform Clashes**: Turns messy timetable overlaps into a clear conflict graph, ensuring no two simultaneous trains are sent to the same platform (with a configurable turnaround buffer).
+- **Tests Capacity Limits**: Shows the optimal number of platforms needed and warns `"Not Possible"` if the inputted platform count is too low.
+- **Prevents Overcrowding**: Distributes trains evenly across all available platforms.
+- **Supports Real-Time Delay Recovery**: Uses `Current Time` so already-departed and in-station trains stay untouched while only conflicting upcoming trains are reassigned.
 
 ## DATA PROCESSING
 
-- **Type Filtering**: Filtered raw schedules to include only Antarkota (Intercity) and Commuter Line services.
-- **Physical Train Merging**: Merged consecutive entries sharing the same physical trainset and timestamp (where only KA_NO and Route change) to prevent assigning one physical train to two different platforms.
-- **Platform Duration Calculation**: Computed platform occupancy duration (Departure - Arrival); imputed missing time intervals using default durations (10 mins for Antarkota, 8 mins for Commuter Line).
+- **Type Filtering**: Filtered raw schedules to include only `Antarkota` (Intercity) and `Commuter Line` services.
+- **Physical Train Merging**: Merged consecutive entries sharing the same physical trainset and turnaround (where `Train_Id` and `Route` change, e.g., `474A/475A`) to prevent assigning one physical train to two different platforms.
+- **Platform Duration Calculation**: Computed platform occupancy duration (`Departure - Arrival`); imputed missing time intervals using default durations (`10` mins for Antarkota, `8` mins for Commuter Line, `1` min for pass-through/*Langsung*).
+- **Template Format**: Standardized on `Time,Train,Train_Id,Type,Route,Duration,Platform` (matching `template.xlsx`), with auto-detection for comma- and semicolon-delimited CSVs.
 
 ## MOCKUP
 
@@ -46,20 +53,23 @@ The tool works with any station's timetable and platform count, and we test it o
 
 ## HOW TO RUN
 1. Run `pip install streamlit plotly pandas` in the terminal
-2. Run directly in VS Code or python railway_platform_app.py
+2. Run directly in VS Code (▶ Run Python File) or:
+   ```bash
+   python railway_platform_app.py
+   ```
 
 ## SAMPLE CASES
-- Case 1 
-  Input:
+- **Case 1 — Auto-Assign Across 6 Platforms (Equal Distribution)**
+  - **Input:** `pasarturi_template.csv` (69 trains), `Use existing Platform column` = Unticked, `Number of platforms` = `6`, `Current Time` = `08:00`, `Turnaround Buffer` = `5 min`.
+  - **Output:** Optimal platforms needed = **3**; assigned equally across **6 platforms** for the **53** present & upcoming trains (`A`: 12, `B`: 10, `C`: 9, `D`: 8, `E`: 7, `F`: 7; `16` already departed), plus downloadable `download.csv`.
 
-  Output:
+- **Case 2 — Insufficient Platforms ("Not Possible")**
+  - **Input:** `pasarturi_template.csv` (69 trains), `Use existing Platform column` = Unticked, `Number of platforms` = `1`, `Current Time` = `08:00`, `Turnaround Buffer` = `5 min`.
+  - **Output:** `Not Possible — 1 platform(s) is below the optimal requirement of 3 platform(s).`
 
-- Case 2
-  Input:
-
-  Output:
-
-- Case 3
-  Input:
-
-  Output:
+- **Case 3 — Existing Platforms & Delay Repair**
+  - **Input:** Filled schedule (3 platforms `A–C`), `Use existing Platform column` = Ticked, `Current Time` = `08:00`, `Delay` = `Jayabaya (92/93)` `+10 min`, `Turnaround Buffer` = `5 min` *(if any `Platform` cell is blank, it returns `"Blank platform detected"`)*.
+  - **Output:** Locks departed/in-station trains and repairs only conflicting upcoming trains:
+    - `Change: Argo Anjasmoro (38B) moves from Platform B to Platform A`
+    - `Change: CL Arjonegoro (447) moves from Platform A to Platform B`
+    - `Change: Mutiara Timur (209A) moves from Platform B to Platform A`
