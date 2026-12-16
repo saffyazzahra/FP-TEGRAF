@@ -1,0 +1,70 @@
+Arrival time;Train;Train Id;Type;Route;Duration
+01:25;Kertajaya;254B;Antarkota;PasarSenen-SBI;10
+03:00;Sancaka Utara;238F;Antarkota;Gambringan-SBI;10
+03:20;CL Jenggala;461;Commuter Line;SBI-Babat;8
+03:55;Sembrani;42;Antarkota;Gambir-SBI;10
+04:15;Anggrek;4B;Antarkota;Gambir-SBI;10
+04:19;Mutiara Timur;210A;Antarkota;Ketapang-SBI;10
+05:15;Pandalungan;32/33;Antarkota;Gambir-SBI / SBI-Jember;7
+05:50;Harina;99;Antarkota;SBI-Cikampek;10
+05:56;CL Arjonegoro;444A;Commuter Line;Babat-SBI;8
+05:59;CL Arjonegoro;445A;Commuter Line;SBI-Sidoarjo;8
+06:15;Ambarawa Ekspres;263;Antarkota;SBI-SemarangPoncol;10
+06:35;CL Jenggala;474A/475A;Commuter Line;Mojokerto-SBI / SBI-Indro;8
+06:52;CL Jenggala;462/463;Commuter Line;Babat-SBI / SBI-Mojokerto;7
+07:00;Sancaka Utara;233F;Antarkota;SBI-Gambringan;10
+07:29;CL Blorasura;438;Commuter Line;Cepu-SBI;8
+07:50;Sembrani;39;Antarkota;SBI-Gambir;10
+07:58;Gumarang;164A;Antarkota;PasarSenen-SBI;10
+08:15;CL Blorasura;439;Commuter Line;SBI-Cepu;8
+08:18;Jayabaya;92/93;Antarkota;PasarSenen-SBI / SBI-Malang;9
+08:25;Harina;96;Antarkota;Cikampek-SBI;10
+08:40;Argo Anjasmoro;38B;Antarkota;Gambir-SBI;10
+08:44;CL Arjonegoro;446;Commuter Line;Sidoarjo-SBI;8
+08:50;CL Arjonegoro;447;Commuter Line;SBI-Bojonegoro;8
+09:00;Mutiara Timur;209A;Antarkota;SBI-Ketapang;10
+09:10;Anggrek;1B;Antarkota;SBI-Gambir;10
+09:15;CL Jenggala;476/477;Commuter Line;Indro-SBI / SBI-Mojokerto;19
+10:40;CL Jenggala;464/465;Commuter Line;Mojokerto-SBI / SBI-Indro;7
+12:05;Argo Anjasmoro;29B;Antarkota;SBI-Gambir;10
+12:35;CL Jenggala;466/467;Commuter Line;Indro-SBI / SBI-Mojokerto;8
+12:50;Airlangga;271A;Antarkota;SBI-PasarSenen;10
+12:55;Ambarawa Ekspres;266;Antarkota;SemarangPoncol-SBI;10
+12:59;Pandalungan;PLB 7048;Antarkota;Jember-SBI;10
+13:07;Pandalungan;PLB 7049;Antarkota;SBI-Gambir;10
+13:30;Ambarawa Ekspres;265;Antarkota;SBI-SemarangPoncol;10
+13:55;CL Jenggala;478/479;Commuter Line;Mojokerto-SBI / SBI-Indro;5
+14:32;CL Arjonegoro;448;Commuter Line;Bojonegoro-SBI;8
+14:46;CL Blorasura;440;Commuter Line;Cepu-SBI;8
+15:00;Gumarang;163A;Antarkota;SBI-PasarSenen;10
+15:05;CL Arjonegoro;449;Commuter Line;SBI-Sidoarjo;8
+15:27;CL Jenggala;480;Commuter Line;Indro-SBI;5
+15:38;CL Jenggala;481;Commuter Line;SBI-Mojokerto;16
+16:05;Anggrek;2B;Antarkota;Gambir-SBI;10
+16:07;Jayabaya;91/94;Antarkota;SBI-PasarSenen / Malang-SBI;12
+16:26;CL Jenggala;469A;Commuter Line;SBI-Indro;4
+16:28;Ambarawa Ekspres;264;Antarkota;SemarangPoncol-SBI;10
+16:30;CL Jenggala;468;Commuter Line;Mojokerto-SBI;8
+17:45;Harina;95;Antarkota;SBI-Cikampek;10
+17:59;CL Jenggala;470A;Commuter Line;Indro-SBI;5
+18:12;CL Jenggala;471B;Commuter Line;SBI-Sidoarjo;8
+18:34;CL Arjonegoro;450;Commuter Line;Sidoarjo-SBI;8
+18:40;CL Arjonegoro;451;Commuter Line;SBI-Babat;8
+18:47;Sembrani;40;Antarkota;Gambir-SBI;10
+18:58;Pandalungan;PLB 7050;Antarkota;Gambir-SBI;10
+19:00;CL Blorasura;441;Commuter Line;SBI-Cepu;8
+19:08;Pandalungan;PLB 7047;Antarkota;SBI-Jember;10
+19:31;CL Jenggala;482/483;Commuter Line;Mojokerto-SBI / SBI-Babat;4
+19:43;Dharmawangsa Ekspres;166A;Antarkota;PasarSenen-SBI;10
+19:45;Pandalungan;31/34;Antarkota;SBI-Gambir / Jember-SBI;9
+20:10;Harina;100;Antarkota;Cikampek-SBI;10
+20:15;Sembrani;41;Antarkota;SBI-Gambir;10
+21:15;Anggrek;3B;Antarkota;SBI-Gambir;10
+21:31;CL Jenggala;472A;Commuter Line;Sidoarjo-SBI;8
+21:53;Airlangga;272B;Antarkota;PasarSenen-SBI;10
+22:10;Blambangan Ekspres;145/148A;Antarkota;SBI-PasarSenen / Ketapang-SBI;13
+22:25;Blambangan Ekspres;146/147;Antarkota;PasarSenen-SBI / SBI-Ketapang;10
+22:30;Kertajaya;253;Antarkota;SBI-PasarSenen;10
+22:36;CL Arjonegoro;452;Commuter Line;Babat-SBI;8
+23:00;Dharmawangsa Ekspres;165;Antarkota;SBI-PasarSenen;10
+23:21;CL Jenggala;484;Commuter Line;Babat-SBI;8

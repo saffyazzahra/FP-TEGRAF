@@ -1,0 +1,95 @@
+Arrival time;Train;Train Id;Type;Route;Duration
+00:40;Pasundan;KA 276P;Antarkota;Kiaracondong ? Surabaya Gubeng;13
+02:10;Commuter Line Supas;KA 453CP;Commuter Line;Surabaya Kota ? Probolinggo;2
+03:20;Bima;KA 8P;Antarkota;Gambir ? Surabaya Gubeng;13
+03:40;Turangga;KA 12P;Antarkota;Bandung ? Surabaya Gubeng;13
+03:57;Commuter Line Dhoho;KA 401P;Commuter Line;Surabaya Kota ? Kertosono;4
+04:04;Mutiara Timur;KA 210P;Antarkota;Ketapang (Banyuwangi) ? Surabaya Pasarturi;4
+04:08;Commuter Line Jenggala;KA 473P;Commuter Line;Surabaya Pasarturi ? Sidoarjo;4
+04:27;Commuter Line Penataran;KA 425AP;Commuter Line;Surabaya Kota ? Kertosono;4
+05:00;Pasundan;KA 275BP;Antarkota;Surabaya Gubeng ? Kiaracondong;13
+05:37;Pandalungan;KA 33P;Antarkota;Surabaya Pasarturi ? Jember;9
+05:55;Probowangi;KA 297P;Antarkota;Surabaya Gubeng ? Ketapang (Banyuwangi);13
+06:01;Jayakarta;KA 252P;Antarkota;Pasar Senen ? Surabaya Gubeng;13
+06:12;Commuter Line Supas;KA 454CP;Commuter Line;Pasuruan ? Surabaya Kota;3
+06:12;Commuter Line Jenggala;KA 474AP;Commuter Line;Mojokerto ? Surabaya Pasarturi;3
+06:13;Commuter Line Arjonegoro;KA 445AP;Commuter Line;Surabaya Pasarturi ? Sidoarjo;2
+06:25;Gayabaru Malam Selatan;KA 89P;Antarkota;Surabaya Gubeng ? Pasar Senen;13
+06:34;Commuter Line Supas;KA 454AP;Commuter Line;Pasuruan ? Surabaya Kota;3
+06:34;Commuter Line Supas;KA 454CP;Commuter Line;Probolinggo ? Surabaya Kota;3
+06:36;Commuter Line Jenggala;KA 474;Commuter Line;Sidoarjo ? Surabaya Pasarturi;4
+06:42;Mutiara Selatan;KA 72P;Antarkota;Bandung ? Surabaya Gubeng;13
+06:53;Commuter Line Penataran;KA 432AP;Commuter Line;Kertosono ? Surabaya Kota;3
+07:00;Sancaka;KA 81;Antarkota;Surabaya Gubeng ? Yogyakarta;13
+07:02;Commuter Line Dhoho;KA 412;Commuter Line;Malang ? Surabaya Kota;7
+07:09;Commuter Line Jenggala;KA 463P;Commuter Line;Surabaya Pasarturi ? Mojokerto;3
+07:15;Commuter Line Penataran;KA 432;Commuter Line;Kertosono ? Surabaya Kota;4
+07:27;Commuter Line Supas;KA 455BP;Commuter Line;Surabaya Kota ? Pasuruan;4
+07:29;Arjuno Ekspres;KA 66FP;Antarkota;Malang ? Surabaya Gubeng;13
+07:52;Commuter Line Penataran;KA 427P;Commuter Line;Surabaya Kota ? Kertosono;4
+08:21;Commuter Line Dhoho;KA 403P;Commuter Line;Surabaya Kota ? Kertosono;3
+08:29;Commuter Line Arjonegoro;KA 446P;Commuter Line;Sidoarjo ? Surabaya Pasarturi;5
+08:30;Argo Wilis;KA 9AP;Antarkota;Surabaya Gubeng ? Bandung;13
+08:39;Jayabaya;KA 93P;Antarkota;Surabaya Pasarturi ? Malang;6
+08:57;Commuter Line Dhoho;KA 414P;Commuter Line;Blitar ? Surabaya Kota;3
+09:05;Argo Semeru;KA 5P;Antarkota;Surabaya Gubeng ? Gambir;13
+09:24;Mutiara Timur;KA 209AP;Antarkota;Surabaya Pasarturi ? Ketapang (Banyuwangi);8
+09:33;Commuter Line Jenggala;KA 477P;Commuter Line;Surabaya Pasarturi ? Mojokerto;4
+09:39;Commuter Line Penataran;KA 422P;Commuter Line;Kertosono ? Surabaya Kota;3
+09:45;Ranggajati;KA 156P;Antarkota;Jember ? Surabaya Gubeng ? Cirebon;36
+10:10;Arjuno Ekspres;KA 65FP;Antarkota;Surabaya Gubeng ? Malang;13
+10:18;Commuter Line Jenggala;KA 464P;Commuter Line;Mojokerto ? Surabaya Pasarturi;3
+10:45;Sancaka;KA 84;Antarkota;Yogyakarta ? Surabaya Gubeng  ? Yogyakarta;13
+11:24;Commuter Line Penataran;KA 424P;Commuter Line;Kertosono ? Surabaya Kota  ? Kertosono;7
+11:37;Commuter Line Dhoho;KA 405P;Commuter Line;Surabaya Kota ? Kertosono;4
+11:42;Commuter Line Supas;KA 456P;Commuter Line;Pasuruan ? Surabaya Kota;3
+12:03;Logawa;KA 250CP;Antarkota;Ketapang (Banyuwangi) ? Surabaya Gubeng;13
+12:21;Sri Tanjung;KA 278P;Antarkota;Lempuyangan ? Surabaya Kota;6
+12:21;Commuter Line Supas;KA 457BP;Commuter Line;Surabaya Kota ? Pasuruan;3
+12:44;Pandalungan;PLB 7048P;Antarkota;Jember ? Surabaya Pasarturi;8
+12:48;Logawa;KA 247CP;Antarkota;Surabaya Gubeng ? Purwokerto;13
+12:56;Commuter Line Jenggala;KA 467P;Commuter Line;Surabaya Pasarturi ? Mojokerto;6
+13:21;Sri Tanjung;KA 280P;Antarkota;Ketapang (Banyuwangi) ? Surabaya Kota?Ketapang (Banyuwangi) ;17
+13:36;Commuter Line Jenggala;KA 478P;Commuter Line;Mojokerto ? Surabaya Pasarturi;3
+13:50;Jayakarta;KA 251P;Antarkota;Surabaya Gubeng ? Pasar Senen;13
+14:00;Logawa;KA 248CP;Antarkota;Purwokerto ? Surabaya Gubeng;13
+14:28;Sri Tanjung;KA 277P;Antarkota;Surabaya Kota ? Lempuyangan;5
+14:45;Logawa;KA 249CP;Antarkota;Surabaya Gubeng ? Ketapang (Banyuwangi);13
+15:01;Commuter Line Dhoho;KA 402P;Commuter Line;Kertosono ? Surabaya Kota  ? Kertosono;4
+15:22;Commuter Line Arjonegoro;KA 449P;Commuter Line;Surabaya Pasarturi ? Sidoarjo;3
+15:32;Sancaka;KA 82BP;Antarkota;Yogyakarta ? Surabaya Gubeng;13
+15:43;Jayabaya;KA 94P;Antarkota;Malang ? Surabaya Pasarturi;4
+15:51;Commuter Line Penataran;KA 426P;Commuter Line;Kertosono ? Surabaya Kota;3
+15:57;Commuter Line Jenggala;KA 481P;Commuter Line;Surabaya Pasarturi ? Mojokerto;4
+16:08;Commuter Line Jenggala;KA 468P;Commuter Line;Mojokerto ? Surabaya Pasarturi;3
+16:35;Sancaka;KA 83BP;Antarkota;Surabaya Gubeng ? Yogyakarta;13
+16:38;Argo Semeru;KA 6P;Antarkota;Gambir ? Surabaya Gubeng;13
+16:58;Ranggajati;KA 154P;Antarkota;Cirebon ? Surabaya Gubeng ? Jember;31
+17:18;Commuter Line Supas;KA 458CP;Commuter Line;Pasuruan ? Surabaya Kota;5
+17:20;Wijaya Kusuma;KA 160P;Antarkota;Ketapang (Banyuwangi) ? Surabaya Gubeng ? Cilacap;27
+17:25;Argo Wilis;KA 10CP;Antarkota;Bandung ? Surabaya Gubeng;13
+17:41;Commuter Line Dhoho;KA 409AP;Commuter Line;Surabaya Kota ? Kertosono;3
+17:52;Commuter Line Penataran;KA 431AP;Commuter Line;Surabaya Kota ? Blitar;4
+18:10;Mutiara Selatan;KA 71P;Antarkota;Surabaya Gubeng ? Bandung;13
+18:20;Commuter Line Arjonegoro;KA 450P;Commuter Line;Sidoarjo ? Surabaya Pasarturi;4
+18:21;Commuter Line Supas;KA 459BP;Commuter Line;Surabaya Kota ? Probolinggo;3
+18:38;Commuter Line Jenggala;KA 471BP;Commuter Line;Surabaya Pasarturi ? Sidoarjo;12
+18:49;Commuter Line Penataran;KA 428AP;Commuter Line;Kertosono ? Surabaya Kota;3
+19:11;Commuter Line Jenggala;KA 482P;Commuter Line;Mojokerto ? Surabaya Pasarturi;3
+19:12;Commuter Line Dhoho;KA 404P;Commuter Line;Kertosono ? Surabaya Kota;3
+19:20;Bima;KA 7P;Antarkota;Surabaya Gubeng ? Gambir;13
+19:24;Pandalungan;KA 34P;Antarkota;Jember ? Surabaya Pasarturi  ? Jember;12
+20:00;Turangga;KA 11P;Antarkota;Surabaya Gubeng ? Bandung;13
+20:11;Commuter Line Penataran;KA 433AP;Commuter Line;Surabaya Kota ? Malang;3
+20:22;Commuter Line Dhoho;KA 411AP;Commuter Line;Surabaya Kota ? Kertosono;4
+21:02;Sancaka;KA 86BP;Antarkota;Yogyakarta ? Surabaya Gubeng;13
+21:17;Commuter Line Jenggala;KA 472AP;Commuter Line;Sidoarjo ? Surabaya Pasarturi;3
+21:41;Blambangan Ekspres;KA 148AP;Antarkota;Ketapang (Banyuwangi) ? Surabaya Pasarturi;5
+22:29;Commuter Line Dhoho;KA 406P;Commuter Line;Kertosono ? Surabaya Kota;3
+22:50;Blambangan Ekspres;KA 147P;Antarkota;Surabaya Pasarturi ? Ketapang (Banyuwangi);10
+23:10;Commuter Line Penataran;KA 430P;Commuter Line;Kertosono ? Surabaya Kota;5
+23:35;Gayabaru Malam Selatan;KA 90P;Antarkota;Pasar Senen ? Surabaya Gubeng;13
+23:44;Commuter Line Supas;KA 460CP;Commuter Line;Probolinggo ? Surabaya Kota;2
+23:48;Wijaya Kusuma;KA 158P;Antarkota;Cilacap ? Surabaya Gubeng  ? Ketapang (Banyuwangi);30
+23:55;Probowangi;KA 298AP;Antarkota;Ketapang (Banyuwangi) ? Surabaya Gubeng;13
+;;;;;

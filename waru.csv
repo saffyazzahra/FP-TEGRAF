@@ -1,0 +1,54 @@
+Arrival time;Train;Train Id;Type;Route;Duration
+00:00;Wijaya Kusuma;173;Antarkota;Surabaya Gubeng-Ketapang (Banyuwangi);1
+02:40;CL Supas;475;Commuter Line;Surabaya Kota-Probolinggo;2
+03:28;Sangkuriang;83;Antarkota;Surabaya Gubeng-Ketapang (Banyuwangi);1
+04:02;Mutiara Timur;264;Antarkota;Ketapang (Banyuwangi)-Surabaya Pasarturi;1
+04:42;CL Penataran;453;Commuter Line;Surabaya Kota-Kertosono;2
+05:37;Probowangi;331;Antarkota;Surabaya Gubeng-Ketapang (Banyuwangi);2
+05:54;CL Jenggala;496;Commuter Line;Mojokerto-Surabaya Pasarturi;3
+06:13;CL Dhoho;446;Commuter Line;Malang-Surabaya Kota;2
+06:42;CL Supas;476;Commuter Line;Probolinggo-Surabaya Kota;6
+06:46;Pandalungan;43;Antarkota;Surabaya Pasarturi-Jember;1
+07:13;CL Arjonegoro;467;Commuter Line;Surabaya Pasarturi-Sidoarjo;6
+07:17;Arjuno;336F;Antarkota;Malang-Surabaya Gubeng;1
+08:17;CL Arjonegoro;468;Commuter Line;Sidoarjo-Surabaya Pasarturi;6
+08:21;Jayabaya;93;Antarkota;Surabaya Pasarturi-Malang;1
+08:35;CL Dhoho;448;Commuter Line;Blitar-Surabaya Kota;6
+08:39;CL Penataran;455;Commuter Line;Surabaya Kota-Kertosono;5
+08:58;CL Supas;477;Commuter Line;Surabaya Kota-Pasuruan;6
+09:17;Ranggajati;168;Antarkota;Jember-Surabaya Gubeng;1
+09:33;CL Jenggala;499;Commuter Line;Surabaya Pasarturi-Mojokerto;3
+09:52;CL Jenggala;486;Commuter Line;Mojokerto-Surabaya Pasarturi;8
+09:58;Mutiara Timur;263;Antarkota;Surabaya Pasarturi-Ketapang (Banyuwangi);1
+10:22;Arjuno;335F;Antarkota;Surabaya Gubeng-Malang;1
+11:19;Pandalungan;48;Antarkota;Jember-Surabaya Pasarturi;1
+12:06;CL Supas;478;Commuter Line;Pasuruan-Surabaya Kota;2
+12:19;Logawa;292;Antarkota;Ketapang (Banyuwangi)-Surabaya Gubeng;1
+12:35;CL Penataran;457;Commuter Line;Surabaya Kota-Kertosono;3
+13:00;Sri Tanjung;314;Antarkota;Ketapang (Banyuwangi)-Surabaya Kota;1
+13:21;Sri Tanjung;313;Antarkota;Surabaya Kota-Ketapang (Banyuwangi);1
+13:33;CL Supas;479;Commuter Line;Surabaya Kota-Pasuruan;2
+14:15;CL Dhoho;436;Commuter Line;Kertosono-Surabaya Kota;2
+14:59;Logawa;291;Antarkota;Surabaya Gubeng-Ketapang (Banyuwangi);1
+15:37;Jayabaya;94;Antarkota;Malang-Surabaya Pasarturi;1
+15:53;CL Arjonegoro;471;Commuter Line;Surabaya Pasarturi-Sidoarjo;8
+15:57;CL Jenggala;490;Commuter Line;Mojokerto-Surabaya Pasarturi;2
+16:17;CL Jenggala;503;Commuter Line;Surabaya Pasarturi-Mojokerto;6
+16:21;Wijaya Kusuma;174;Antarkota;Ketapang (Banyuwangi)-Surabaya Gubeng;1
+17:05;Ranggajati;167;Antarkota;Surabaya Gubeng-Jember;1
+17:18;CL Supas;480;Commuter Line;Pasuruan-Surabaya Kota;2
+17:44;CL Arjonegoro;472;Commuter Line;Sidoarjo-Surabaya Pasarturi;8
+17:48;CL Penataran;459;Commuter Line;Surabaya Kota-Blitar;2
+18:14;CL Dhoho;438;Commuter Line;Kertosono-Surabaya Kota;10
+18:42;Pandalungan;47;Antarkota;Surabaya Pasarturi-Jember;1
+18:54;CL Jenggala;493;Commuter Line;Surabaya Pasarturi-Sidoarjo;6
+18:58;Pandalungan;44;Antarkota;Jember-Surabaya Pasarturi;1
+19:12;CL Supas;481;Commuter Line;Surabaya Kota-Probolinggo;2
+20:14;Sangkuriang;84;Antarkota;Ketapang (Banyuwangi)-Surabaya Gubeng;1
+20:39;CL Jenggala;494;Commuter Line;Sidoarjo-Surabaya Pasarturi;3
+21:00;CL Penataran;461;Commuter Line;Surabaya Kota-Malang;7
+21:23;Blambangan;148;Antarkota;Ketapang (Banyuwangi)-Surabaya Pasarturi;1
+22:33;CL Dhoho;440;Commuter Line;Kertosono-Surabaya Kota;2
+22:51;CL Supas;482;Commuter Line;Probolinggo-Surabaya Kota;2
+23:10;Blambangan;147;Antarkota;Surabaya Pasarturi-Ketapang (Banyuwangi);1
+23:37;Probowangi;332;Antarkota;Ketapang (Banyuwangi)-Surabaya Gubeng;2
